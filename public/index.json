@@ -1,0 +1,15 @@
+{
+  "apiVersion": 1,
+  "generatedAt": "2026-12-19T01:31:45Z",
+  "plugins": [
+    {
+      "pluginId": "bilibili-live",
+      "version": "1.0.0",
+      "zipURL": "https://xianhuchen-cmyk.github.io/angel-live-subscription/plugins/bilibili-live-1.0.0.zip",
+      "sha256": "d16e2d94ea86d05d841700ee93c1a35b924448648f695a394bc7e28d5c221a64",
+      "changelog": [
+        "首版：直播分区、房间列表、多清晰度播放（HLS 优先）"
+      ]
+    }
+  ]
+}
