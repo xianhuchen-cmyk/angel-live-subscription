@@ -1,0 +1,14 @@
+{
+  "apiVersion": 1,
+  "changelog": [
+    "首版：直播分区、房间列表、多清晰度播放（HLS 优先）"
+  ],
+  "displayName": "哔哩哔哩直播",
+  "entry": "index.js",
+  "liveTypes": [
+    "my-bilibili"
+  ],
+  "minHostVersion": "2.0.0",
+  "pluginId": "bilibili-live",
+  "version": "1.0.0"
+}
